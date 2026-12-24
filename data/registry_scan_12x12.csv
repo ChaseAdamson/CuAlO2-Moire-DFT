@@ -1,0 +1,193 @@
+polytype,termination,fa,fb,sep_opt_A,source,dE_meV
+2H,Cu-O (standard),0.0,0.0833,1.8474,12x12 symmetry-unique registry,34.13
+2H,Cu-O (standard),0.0,0.1667,1.8214,12x12 symmetry-unique registry,118.05
+2H,Cu-O (standard),0.0,0.25,1.783,12x12 symmetry-unique registry,250.0
+2H,Cu-O (standard),0.0,0.3333,1.7426,12x12 symmetry-unique registry,410.64
+2H,Cu-O (standard),0.0,0.4167,1.7192,12x12 symmetry-unique registry,557.42
+2H,Cu-O (standard),0.0,0.5,1.7165,12x12 symmetry-unique registry,620.55
+2H,Cu-O (standard),0.0833,0.1667,1.8297,12x12 symmetry-unique registry,89.33
+2H,Cu-O (standard),0.0833,0.25,1.7971,12x12 symmetry-unique registry,195.47
+2H,Cu-O (standard),0.0833,0.3333,1.7561,12x12 symmetry-unique registry,340.0
+2H,Cu-O (standard),0.0833,0.4167,1.7215,12x12 symmetry-unique registry,493.9
+2H,Cu-O (standard),0.0833,0.5,1.7089,12x12 symmetry-unique registry,601.97
+2H,Cu-O (standard),0.1667,0.0833,1.83,12x12 symmetry-unique registry,91.57
+2H,Cu-O (standard),0.1667,0.3333,1.7616,12x12 symmetry-unique registry,315.78
+2H,Cu-O (standard),0.1667,0.4167,1.7256,12x12 symmetry-unique registry,459.3
+2H,Cu-O (standard),0.1667,0.5,1.705,12x12 symmetry-unique registry,586.38
+2H,Cu-O (standard),0.1667,0.5833,1.7018,12x12 symmetry-unique registry,639.44
+2H,Cu-O (standard),0.25,0.0833,1.7981,12x12 symmetry-unique registry,202.54
+2H,Cu-O (standard),0.25,0.5,1.7042,12x12 symmetry-unique registry,580.42
+2H,Cu-O (standard),0.25,0.5833,1.6983,12x12 symmetry-unique registry,660.1
+2H,Cu-O (standard),0.3333,0.0833,1.7595,12x12 symmetry-unique registry,354.95
+2H,Cu-O (standard),0.3333,0.1667,1.7657,12x12 symmetry-unique registry,335.57
+2H,Cu-O (standard),0.3333,0.6667,1.6973,12x12 symmetry-unique registry,688.26
+2H,Cu-O (standard),0.4167,0.0833,1.7305,12x12 symmetry-unique registry,519.01
+2H,Cu-O (standard),0.4167,0.1667,1.7381,12x12 symmetry-unique registry,497.28
+2H,Cu-O (standard),0.5,0.0833,1.7252,12x12 symmetry-unique registry,634.84
+2H,Cu-O (standard),0.5,0.1667,1.732,12x12 symmetry-unique registry,642.39
+2H,Cu-O (standard),0.5,0.25,1.7345,12x12 symmetry-unique registry,644.56
+2H,Cu-O (standard),0.5833,0.1667,1.737,12x12 symmetry-unique registry,702.84
+2H,Cu-O (standard),0.5833,0.25,1.7454,12x12 symmetry-unique registry,741.41
+2H,Cu-O (standard),0.6667,0.3333,1.7532,12x12 symmetry-unique registry,779.02
+2H,Cu-O (standard),0.0,0.0,1.8578,refined reference registry,0.0
+2H,Cu-O (standard),0.0,0.2,1.8123,refined reference registry,163.61
+2H,Cu-O (standard),0.0,0.4,1.7258,refined reference registry,531.92
+2H,Cu-O (standard),0.2,0.4,1.7373,refined reference registry,426.79
+2H,Cu-O (standard),0.2,0.6,1.7026,refined reference registry,651.92
+2H,Cu-O (standard),0.4,0.2,1.7481,refined reference registry,461.54
+2H,Cu-O (standard),0.6,0.2,1.7444,refined reference registry,724.71
+2H,O-O,0.0,0.0833,2.144,12x12 symmetry-unique registry,7.24
+2H,O-O,0.0,0.1667,2.1194,12x12 symmetry-unique registry,28.19
+2H,O-O,0.0,0.25,2.0826,12x12 symmetry-unique registry,62.21
+2H,O-O,0.0,0.3333,2.0531,12x12 symmetry-unique registry,109.46
+2H,O-O,0.0,0.4167,2.0643,12x12 symmetry-unique registry,162.34
+2H,O-O,0.0,0.5,2.0867,12x12 symmetry-unique registry,187.33
+2H,O-O,0.0833,0.1667,2.1275,12x12 symmetry-unique registry,21.28
+2H,O-O,0.0833,0.25,2.096,12x12 symmetry-unique registry,48.72
+2H,O-O,0.0833,0.3333,2.0597,12x12 symmetry-unique registry,89.6
+2H,O-O,0.0833,0.4167,2.0491,12x12 symmetry-unique registry,142.73
+2H,O-O,0.0833,0.5,2.0786,12x12 symmetry-unique registry,187.05
+2H,O-O,0.1667,0.3333,2.0625,12x12 symmetry-unique registry,83.04
+2H,O-O,0.1667,0.4167,2.0376,12x12 symmetry-unique registry,131.97
+2H,O-O,0.1667,0.5,2.0563,12x12 symmetry-unique registry,186.53
+2H,O-O,0.1667,0.5833,2.0857,12x12 symmetry-unique registry,211.58
+2H,O-O,0.25,0.5,2.041,12x12 symmetry-unique registry,186.13
+2H,O-O,0.25,0.5833,2.0843,12x12 symmetry-unique registry,229.06
+2H,O-O,0.3333,0.6667,2.1085,12x12 symmetry-unique registry,247.63
+2H,O-O,0.0,0.0,2.1589,refined reference registry,0.0
+2H,O-O,0.0,0.2,2.107,refined reference registry,39.29
+2H,O-O,0.0,0.4,2.0639,refined reference registry,152.25
+2H,O-O,0.2,0.4,2.0417,refined reference registry,120.5
+2H,O-O,0.2,0.6,2.0947,refined reference registry,221.07
+2H,Cu-Cu,0.0,0.0833,2.2671,12x12 symmetry-unique registry,440.86
+2H,Cu-Cu,0.0,0.1667,2.2313,12x12 symmetry-unique registry,413.45
+2H,Cu-Cu,0.0,0.25,2.1692,12x12 symmetry-unique registry,358.43
+2H,Cu-Cu,0.0,0.3333,2.0788,12x12 symmetry-unique registry,264.66
+2H,Cu-Cu,0.0,0.4167,1.9826,12x12 symmetry-unique registry,156.22
+2H,Cu-Cu,0.0,0.5,1.934,12x12 symmetry-unique registry,101.98
+2H,Cu-Cu,0.0833,0.1667,2.2432,12x12 symmetry-unique registry,422.97
+2H,Cu-Cu,0.0833,0.25,2.1946,12x12 symmetry-unique registry,382.02
+2H,Cu-Cu,0.0833,0.3333,2.1165,12x12 symmetry-unique registry,305.71
+2H,Cu-Cu,0.0833,0.4167,2.0193,12x12 symmetry-unique registry,197.81
+2H,Cu-Cu,0.0833,0.5,1.9386,12x12 symmetry-unique registry,105.85
+2H,Cu-Cu,0.1667,0.3333,2.1293,12x12 symmetry-unique registry,319.31
+2H,Cu-Cu,0.1667,0.4167,2.0388,12x12 symmetry-unique registry,221.09
+2H,Cu-Cu,0.1667,0.5,1.9456,12x12 symmetry-unique registry,113.29
+2H,Cu-Cu,0.1667,0.5833,1.9,12x12 symmetry-unique registry,60.61
+2H,Cu-Cu,0.25,0.5,1.948,12x12 symmetry-unique registry,116.97
+2H,Cu-Cu,0.25,0.5833,1.8772,12x12 symmetry-unique registry,34.19
+2H,Cu-Cu,0.3333,0.6667,1.8478,12x12 symmetry-unique registry,0.0
+2H,Cu-Cu,0.0,0.0,2.2835,refined reference registry,447.56
+2H,Cu-Cu,0.0,0.2,2.2156,refined reference registry,395.27
+2H,Cu-Cu,0.0,0.4,2.0054,refined reference registry,176.45
+2H,Cu-Cu,0.2,0.4,2.0647,refined reference registry,245.28
+2H,Cu-Cu,0.2,0.6,1.8904,refined reference registry,44.75
+3R,Cu-O (standard),0.0,0.0833,1.8443,12x12 symmetry-unique registry,34.06
+3R,Cu-O (standard),0.0,0.1667,1.8169,12x12 symmetry-unique registry,118.06
+3R,Cu-O (standard),0.0,0.25,1.7759,12x12 symmetry-unique registry,250.44
+3R,Cu-O (standard),0.0,0.3333,1.7319,12x12 symmetry-unique registry,412.46
+3R,Cu-O (standard),0.0,0.4167,1.7052,12x12 symmetry-unique registry,562.16
+3R,Cu-O (standard),0.0,0.5,1.7018,12x12 symmetry-unique registry,627.4
+3R,Cu-O (standard),0.0833,0.1667,1.8257,12x12 symmetry-unique registry,89.27
+3R,Cu-O (standard),0.0833,0.25,1.791,12x12 symmetry-unique registry,195.58
+3R,Cu-O (standard),0.0833,0.3333,1.747,12x12 symmetry-unique registry,340.82
+3R,Cu-O (standard),0.0833,0.4167,1.7085,12x12 symmetry-unique registry,496.61
+3R,Cu-O (standard),0.0833,0.5,1.6937,12x12 symmetry-unique registry,607.42
+3R,Cu-O (standard),0.1667,0.0833,1.8259,12x12 symmetry-unique registry,91.57
+3R,Cu-O (standard),0.1667,0.3333,1.753,12x12 symmetry-unique registry,316.34
+3R,Cu-O (standard),0.1667,0.4167,1.7135,12x12 symmetry-unique registry,461.16
+3R,Cu-O (standard),0.1667,0.5,1.6898,12x12 symmetry-unique registry,590.68
+3R,Cu-O (standard),0.1667,0.5833,1.686,12x12 symmetry-unique registry,645.34
+3R,Cu-O (standard),0.25,0.0833,1.792,12x12 symmetry-unique registry,202.89
+3R,Cu-O (standard),0.25,0.5,1.6891,12x12 symmetry-unique registry,584.31
+3R,Cu-O (standard),0.25,0.5833,1.682,12x12 symmetry-unique registry,666.1
+3R,Cu-O (standard),0.3333,0.0833,1.7502,12x12 symmetry-unique registry,356.42
+3R,Cu-O (standard),0.3333,0.1667,1.757,12x12 symmetry-unique registry,336.96
+3R,Cu-O (standard),0.3333,0.6667,1.6807,12x12 symmetry-unique registry,694.98
+3R,Cu-O (standard),0.4167,0.0833,1.7177,12x12 symmetry-unique registry,523.21
+3R,Cu-O (standard),0.4167,0.1667,1.726,12x12 symmetry-unique registry,501.24
+3R,Cu-O (standard),0.5,0.0833,1.7111,12x12 symmetry-unique registry,642.67
+3R,Cu-O (standard),0.5,0.1667,1.7182,12x12 symmetry-unique registry,650.64
+3R,Cu-O (standard),0.5,0.25,1.7209,12x12 symmetry-unique registry,652.91
+3R,Cu-O (standard),0.5833,0.1667,1.7236,12x12 symmetry-unique registry,713.64
+3R,Cu-O (standard),0.5833,0.25,1.7326,12x12 symmetry-unique registry,753.84
+3R,Cu-O (standard),0.6667,0.3333,1.741,12x12 symmetry-unique registry,793.16
+3R,Cu-O (standard),0.0,0.0,1.8558,refined reference registry,0.0
+3R,Cu-O (standard),0.0,0.2,1.8069,refined reference registry,163.78
+3R,Cu-O (standard),0.0,0.4,1.7121,refined reference registry,535.83
+3R,Cu-O (standard),0.2,0.4,1.7258,refined reference registry,428.11
+3R,Cu-O (standard),0.2,0.6,1.6861,refined reference registry,657.73
+3R,Cu-O (standard),0.4,0.2,1.7367,refined reference registry,464.7
+3R,Cu-O (standard),0.6,0.2,1.731,refined reference registry,736.32
+3R,O-O,0.0,0.0833,2.1426,12x12 symmetry-unique registry,7.67
+3R,O-O,0.0,0.1667,2.1183,12x12 symmetry-unique registry,30.06
+3R,O-O,0.0,0.25,2.0805,12x12 symmetry-unique registry,66.52
+3R,O-O,0.0,0.3333,2.0495,12x12 symmetry-unique registry,117.41
+3R,O-O,0.0,0.4167,2.0644,12x12 symmetry-unique registry,174.43
+3R,O-O,0.0,0.5,2.0884,12x12 symmetry-unique registry,201.32
+3R,O-O,0.0833,0.1667,2.1267,12x12 symmetry-unique registry,23.11
+3R,O-O,0.0833,0.25,2.0957,12x12 symmetry-unique registry,53.37
+3R,O-O,0.0833,0.3333,2.0592,12x12 symmetry-unique registry,98.57
+3R,O-O,0.0833,0.4167,2.052,12x12 symmetry-unique registry,156.87
+3R,O-O,0.0833,0.5,2.084,12x12 symmetry-unique registry,204.67
+3R,O-O,0.1667,0.0833,2.126,12x12 symmetry-unique registry,22.22
+3R,O-O,0.1667,0.3333,2.0631,12x12 symmetry-unique registry,92.29
+3R,O-O,0.1667,0.4167,2.0431,12x12 symmetry-unique registry,147.11
+3R,O-O,0.1667,0.5,2.0672,12x12 symmetry-unique registry,206.45
+3R,O-O,0.1667,0.5833,2.0934,12x12 symmetry-unique registry,233.36
+3R,O-O,0.25,0.0833,2.093,12x12 symmetry-unique registry,50.6
+3R,O-O,0.25,0.5,2.0569,12x12 symmetry-unique registry,206.9
+3R,O-O,0.25,0.5833,2.095,12x12 symmetry-unique registry,252.93
+3R,O-O,0.3333,0.0833,2.0525,12x12 symmetry-unique registry,92.95
+3R,O-O,0.3333,0.1667,2.0543,12x12 symmetry-unique registry,84.71
+3R,O-O,0.3333,0.6667,2.1138,12x12 symmetry-unique registry,273.3
+3R,O-O,0.4167,0.0833,2.0412,12x12 symmetry-unique registry,148.8
+3R,O-O,0.4167,0.1667,2.0247,12x12 symmetry-unique registry,133.87
+3R,O-O,0.5,0.0833,2.0735,12x12 symmetry-unique registry,196.43
+3R,O-O,0.5,0.1667,2.0449,12x12 symmetry-unique registry,190.87
+3R,O-O,0.5,0.25,2.0279,12x12 symmetry-unique registry,188.02
+3R,O-O,0.5833,0.1667,2.0734,12x12 symmetry-unique registry,218.22
+3R,O-O,0.5833,0.25,2.0667,12x12 symmetry-unique registry,233.26
+3R,O-O,0.6667,0.3333,2.0841,12x12 symmetry-unique registry,252.3
+3R,O-O,0.0,0.0,2.158,refined reference registry,0.0
+3R,O-O,0.0,0.2,2.1049,refined reference registry,41.77
+3R,O-O,0.0,0.4,2.0627,refined reference registry,163.37
+3R,O-O,0.2,0.4,2.0496,refined reference registry,134.41
+3R,O-O,0.2,0.6,2.1047,refined reference registry,244.01
+3R,O-O,0.4,0.2,2.0333,refined reference registry,121.78
+3R,O-O,0.6,0.2,2.0813,refined reference registry,226.69
+3R,Cu-Cu,0.0,0.0833,2.264,12x12 symmetry-unique registry,466.91
+3R,Cu-Cu,0.0,0.1667,2.2277,12x12 symmetry-unique registry,438.13
+3R,Cu-Cu,0.0,0.25,2.1621,12x12 symmetry-unique registry,380.19
+3R,Cu-Cu,0.0,0.3333,2.0692,12x12 symmetry-unique registry,281.88
+3R,Cu-Cu,0.0,0.4167,1.9681,12x12 symmetry-unique registry,167.7
+3R,Cu-Cu,0.0,0.5,1.9204,12x12 symmetry-unique registry,109.98
+3R,Cu-Cu,0.0833,0.1667,2.2402,12x12 symmetry-unique registry,448.07
+3R,Cu-Cu,0.0833,0.25,2.188,12x12 symmetry-unique registry,404.93
+3R,Cu-Cu,0.0833,0.3333,2.106,12x12 symmetry-unique registry,324.71
+3R,Cu-Cu,0.0833,0.4167,2.0071,12x12 symmetry-unique registry,211.48
+3R,Cu-Cu,0.0833,0.5,1.9217,12x12 symmetry-unique registry,113.81
+3R,Cu-Cu,0.1667,0.0833,2.2401,12x12 symmetry-unique registry,448.23
+3R,Cu-Cu,0.1667,0.3333,2.1181,12x12 symmetry-unique registry,339.03
+3R,Cu-Cu,0.1667,0.4167,2.0259,12x12 symmetry-unique registry,235.98
+3R,Cu-Cu,0.1667,0.5,1.9295,12x12 symmetry-unique registry,121.88
+3R,Cu-Cu,0.1667,0.5833,1.8797,12x12 symmetry-unique registry,65.31
+3R,Cu-Cu,0.25,0.0833,2.1895,12x12 symmetry-unique registry,405.28
+3R,Cu-Cu,0.25,0.5,1.9326,12x12 symmetry-unique registry,125.86
+3R,Cu-Cu,0.25,0.5833,1.8554,12x12 symmetry-unique registry,37.08
+3R,Cu-Cu,0.3333,0.0833,2.1084,12x12 symmetry-unique registry,325.14
+3R,Cu-Cu,0.3333,0.1667,2.1218,12x12 symmetry-unique registry,339.56
+3R,Cu-Cu,0.3333,0.6667,1.8223,12x12 symmetry-unique registry,0.0
+3R,Cu-Cu,0.4167,0.0833,2.0055,12x12 symmetry-unique registry,212.03
+3R,Cu-Cu,0.4167,0.1667,2.0257,12x12 symmetry-unique registry,236.78
+3R,Cu-Cu,0.5,0.0833,1.9242,12x12 symmetry-unique registry,114.62
+3R,Cu-Cu,0.5,0.1667,1.9311,12x12 symmetry-unique registry,123.23
+3R,Cu-Cu,0.5,0.25,1.9343,12x12 symmetry-unique registry,127.44
+3R,Cu-Cu,0.5833,0.1667,1.8835,12x12 symmetry-unique registry,67.07
+3R,Cu-Cu,0.5833,0.25,1.8607,12x12 symmetry-unique registry,39.49
+3R,Cu-Cu,0.6667,0.3333,1.8311,12x12 symmetry-unique registry,3.08
+3R,Cu-Cu,0.0,0.0,2.2814,refined reference registry,473.74
+3R,Cu-Cu,0.0,0.2,2.2112,refined reference registry,419.19
+3R,Cu-Cu,0.0,0.4,1.9923,refined reference registry,189.04
+3R,Cu-Cu,0.2,0.4,2.0545,refined reference registry,261.36
+3R,Cu-Cu,0.2,0.6,1.8706,refined reference registry,48.08
